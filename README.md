@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Ömer Affan Soykök
 
-<!--
-**omer-affan-soykok/omer-affan-soykok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Electrical and Electronics Engineering student based in Istanbul, Türkiye.
 
-Here are some ideas to get you started:
+My primary interests include embedded systems, digital signal processing,
+RF systems, wireless communications and circuit design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+- Passive RF-Based Drone Detection System
+- Secure Wireless Communication Between Embedded Devices
+
+## Technical Skills
+
+- **Programming:** Python, C, C++
+- **Embedded Systems:** Arduino, STM32, mikroC
+- **Engineering Tools:** Proteus
+- **Technical Areas:** Signal Processing, Circuit Design, RF Systems
+- **Development Tools:** Git, GitHub and Linux
+
+## Currently Learning
+
+- STM32 development
+- Embedded communication protocols
+- RF signal analysis
+- Secure wireless communication
+
+## Contact
+
+- [LinkedIn](www.linkedin.com/in/omer-affan-soykok)
