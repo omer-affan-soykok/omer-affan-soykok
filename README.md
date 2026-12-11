@@ -8,7 +8,7 @@ My academic interests include embedded sensing, RF systems, wireless communicati
 
 ## Featured project
 
-### Portable ECG Monitoring and Offline Arrhythmia Classification
+### [Portable ECG Monitoring and Offline Arrhythmia Classification](https://github.com/omer-affan-soykok/portable-ecg)
 
 **Ongoing team graduation project · EENL401**
 
@@ -23,7 +23,7 @@ The November 2026 development milestone documents:
 
 The offline classifier is separate from the live monitor. Integrated hardware acquisition and calibration remain development tasks in that milestone; the prototype is not a clinical diagnostic device.
 
-*Project source code and documentation are being organized for publication in a dedicated repository.*
+[**Explore the source code, reproducible workflows, tests, and hardware documentation →**](https://github.com/omer-affan-soykok/portable-ecg)
 
 ## Further project interests
 
