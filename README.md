@@ -1,30 +1,57 @@
-# Hi, I'm Ömer Affan Soykök
+# Ömer Affan Soykök
 
-I am an Electrical and Electronics Engineering student based in Istanbul, Türkiye.
+**Electrical & Electronics Engineering undergraduate · Embedded Systems · Signal Processing · Wireless Communications**
 
-My primary interests include embedded systems, digital signal processing,
-RF systems, wireless communications and circuit design.
+I study Electrical and Electronics Engineering at İstanbul Nişantaşı University, with graduation expected in 2027. Based in İstanbul, Türkiye, I am interested in connecting electronic hardware, signal processing and software to build and evaluate practical engineering systems.
 
-## Current Projects
+My academic interests include embedded sensing, RF systems, wireless communications and machine learning for engineering applications. I am preparing for master's study in these areas.
 
-- Passive RF-Based Drone Detection System
-- Secure Wireless Communication Between Embedded Devices
+## Featured project
 
-## Technical Skills
+### Portable ECG Monitoring and Offline Arrhythmia Classification
 
-- **Programming:** Python, C, C++
-- **Embedded Systems:** Arduino, STM32, mikroC
-- **Engineering Tools:** Proteus
-- **Technical Areas:** Signal Processing, Circuit Design, RF Systems
-- **Development Tools:** Git, GitHub and Linux
+**Ongoing team graduation project · EENL401**
 
-## Currently Learning
+An educational project combining a portable ECG acquisition prototype with a separate Python framework for offline heartbeat classification.
 
-- STM32 development
-- Embedded communication protocols
-- RF signal analysis
-- Secure wireless communication
+The November 2026 development milestone documents:
 
-## Contact
+- **Signal processing:** MIT-BIH waveform and annotation loading, beat detection, feature extraction and detection evaluation.
+- **Machine learning:** baseline, Random Forest and SVM experiments, with subject-group validation and class-level error analysis.
+- **Live software:** waveform display, simulated and recorded inputs, UDP reception, recording, replay and stream recovery.
+- **Hardware development:** an ESP32/AD8232 acquisition design, component testing and firmware integration work.
 
-- [LinkedIn](www.linkedin.com/in/omer-affan-soykok)
+The offline classifier is separate from the live monitor. Integrated hardware acquisition and calibration remain development tasks in that milestone; the prototype is not a clinical diagnostic device.
+
+*Project source code and documentation are being organized for publication in a dedicated repository.*
+
+## Further project interests
+
+| Direction | Technical focus |
+| --- | --- |
+| Passive RF UAV detection | RF signal analysis, time-frequency features and machine learning evaluation |
+| Ku-band passive receiver research | Receiver modeling, simulation and uncertainty analysis |
+| Secure embedded wireless communication | Embedded networking, communication protocols and security |
+
+These directions are at different stages of development. Implementation details and results will be presented in their individual repositories as they are published.
+
+## Technical background
+
+| Area | Languages, tools and experience |
+| --- | --- |
+| Programming | Python, C, C++ |
+| Circuit and microcontroller work | Proteus, PIC microcontrollers, mikroC |
+| ECG project software | Python signal processing, offline ML evaluation and UDP streaming |
+| Development tools | Git, GitHub, Visual Studio Code |
+
+**Currently developing:** STM32 programming, embedded communication protocols and RF signal analysis.
+
+## Education
+
+**İstanbul Nişantaşı University**  
+Undergraduate programme in Electrical and Electronics Engineering (English)  
+2023–2027 · Expected graduation: 2027
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/omer-affan-soykok)
